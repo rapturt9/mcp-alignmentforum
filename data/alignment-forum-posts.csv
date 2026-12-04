@@ -1,4 +1,20 @@
 "_id","slug","title","summary","pageUrl","author","authorSlug","karma","voteCount","commentsCount","postedAt","wordCount","af"
+"E9autEXtf8kfaGhg8","toward-a-science-of-rl-dynamics-introducing-trait-selection","Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition","arXiv | Apollo Blog | Data | Code
+
+This is the second of two posts. The first describes Apollo Research’s vision for RL dynamics.
+
+The research agenda and broader judgments about the role of RL dynamics in reducing AI risk are those of the Apollo Research authors and do not necessarily reflect the views of the other authors or their institutions.
+
+----------------------------------------
+
+TL;DR. Why do some model traits become more common during RL training, and which training pressures drive...","https://www.lesswrong.com/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection","Teun van der Weij","teun-van-der-weij","42","14","2","2026-12-03T16:57:23.450Z","16672","True"
+"TEZthBYD3Qimmb6SK","toward-a-science-of-rl-dynamics","Toward a science of RL dynamics","TL;DR. In this blog post, we argue for a science of RL dynamics as a crucial pillar in AI safety[1] to enable principled mitigations that remain robust for future RL training.[2]
+
+This is the first post in a series of two. In our second post (arXiv), we describe a specific direction we pursued.
+
+----------------------------------------
+
+Which training pressures cause misaligned traits to change during RL? Are proposed mitigation techniques sufficient to eliminate all of these pressures, and w...","https://www.lesswrong.com/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics","Teun van der Weij","teun-van-der-weij","55","19","0","2026-12-03T16:46:24.164Z","1762","True"
 "o9dPGxEbpQrnasgDB","i-don-t-expect-superposition-in-transformer-mlp-neurons","I don’t expect superposition in transformer MLP neurons","I currently believe that in a typical (well trained and under-parametrized) transformer model, there is something like superposition-type compression in the residual stream, but not in the MLP neurons.
 
 By ""superposition-type compression"", I mean some way of storing extra features using the fact that you can have almost orthogonal directions embedded in .[1]
