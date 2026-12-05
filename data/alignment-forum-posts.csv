@@ -1,4 +1,22 @@
 "_id","slug","title","summary","pageUrl","author","authorSlug","karma","voteCount","commentsCount","postedAt","wordCount","af"
+"HSHzrZgTK7DC3YHeG","my-agi-safety-research-2026-review-27-plans","My AGI safety research: 2026 review, ’27 plans","Previous: 2025, 2024, 2022
+
+
+
+
+“Our greatest fear should not be of failure, but of succeeding at something that doesn't really matter.” –attributed to DL Moody
+
+
+
+
+JASON: “We can get mythical animals? Maybe I’ll get a [robustly positive AI x-risk intervention].”
+ELEANOR: “[Robustly positive AI x-risk interventions] are real.”
+JASON: “That’s the spirit, Eleanor. They’re real to me too.”
+–After a The Good Place meme by @Linch
+
+
+1. Background & threat model
+(copied from last year, with minor upd...","https://www.lesswrong.com/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans","Steven Byrnes","steve2152","86","24","6","2026-12-04T15:11:24.914Z","3303","True"
 "E9autEXtf8kfaGhg8","toward-a-science-of-rl-dynamics-introducing-trait-selection","Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition","arXiv | Apollo Blog | Data | Code
 
 This is the second of two posts. The first describes Apollo Research’s vision for RL dynamics.
@@ -7,14 +25,14 @@ The research agenda and broader judgments about the role of RL dynamics in reduc
 
 ----------------------------------------
 
-TL;DR. Why do some model traits become more common during RL training, and which training pressures drive...","https://www.lesswrong.com/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection","Teun van der Weij","teun-van-der-weij","42","14","2","2026-12-03T16:57:23.450Z","16672","True"
+TL;DR. Why do some model traits become more common during RL training, and which training pressures drive...","https://www.lesswrong.com/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection","Teun van der Weij","teun-van-der-weij","68","20","8","2026-12-03T16:57:23.450Z","16672","True"
 "TEZthBYD3Qimmb6SK","toward-a-science-of-rl-dynamics","Toward a science of RL dynamics","TL;DR. In this blog post, we argue for a science of RL dynamics as a crucial pillar in AI safety[1] to enable principled mitigations that remain robust for future RL training.[2]
 
 This is the first post in a series of two. In our second post (arXiv), we describe a specific direction we pursued.
 
 ----------------------------------------
 
-Which training pressures cause misaligned traits to change during RL? Are proposed mitigation techniques sufficient to eliminate all of these pressures, and w...","https://www.lesswrong.com/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics","Teun van der Weij","teun-van-der-weij","55","19","0","2026-12-03T16:46:24.164Z","1762","True"
+Which training pressures cause misaligned traits to change during RL? Are proposed mitigation techniques sufficient to eliminate all of these pressures, and w...","https://www.lesswrong.com/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics","Teun van der Weij","teun-van-der-weij","78","27","0","2026-12-03T16:46:24.164Z","1762","True"
 "o9dPGxEbpQrnasgDB","i-don-t-expect-superposition-in-transformer-mlp-neurons","I don’t expect superposition in transformer MLP neurons","I currently believe that in a typical (well trained and under-parametrized) transformer model, there is something like superposition-type compression in the residual stream, but not in the MLP neurons.
 
 By ""superposition-type compression"", I mean some way of storing extra features using the fact that you can have almost orthogonal directions embedded in .[1]
