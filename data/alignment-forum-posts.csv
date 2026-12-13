@@ -1,7 +1,17 @@
 "_id","slug","title","summary","pageUrl","author","authorSlug","karma","voteCount","commentsCount","postedAt","wordCount","af"
+"LFJMw7cH446fdpHpW","scheming-assessments-apollo-research-s-embedded-evaluations","Scheming Assessments: Apollo Research's Embedded Evaluations Program","See also: https://www.apolloresearch.ai/blog/scheming-assessments
+
+
+Summary
+In this post, we describe
+
+ 1. Scheming assessments, which is our program for embedded evaluations. It includes
+    1. Part 1: Training run assessments: Understand the dynamics of the training process and whether they reinforce scheming cognition.
+    2. Part 2: Evaluation assessments: Check whether the developer's evaluations and red teaming would have caught a scheming model.
+    3. Part 3: Oversight assessments: Ch...","https://www.lesswrong.com/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations","Marius Hobbhahn","marius-hobbhahn","41","12","1","2026-12-12T14:06:06.870Z","4735","True"
 "eG9usfcFGtC8okkrS","ambitious-mechanistic-estimation","Ambitious mechanistic estimation","This document lays out ARC's approach to indefinitely scalable alignment: how we might be able to robustly constrain the intentions of an arbitrarily intelligent AI system.[1] Many of the ideas here are ones we have been discussing for several years, but we now have a clearer picture of how all the different pieces could fit together. This work is an attempt to describe this entire picture in detail.[2]
 
-In short, ARC's approach is ambitious mechanistic estimation: something that would achiev...","https://www.lesswrong.com/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation","Jacob_Hilton","jacob_hilton","85","31","13","2026-12-11T16:51:07.839Z","14728","True"
+In short, ARC's approach is ambitious mechanistic estimation: something that would achiev...","https://www.lesswrong.com/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation","Jacob_Hilton","jacob_hilton","128","46","19","2026-12-11T16:51:07.839Z","14728","True"
 "rJqezTYK52JHw8ZtY","the-stop-ai-now-sain-plan-1","The Stop AI Now (SAIN) Plan","This is a copy of my essay The SAIN Plan. I've also Tweeted about it here.
 
 ---------------------------------------------------------------------------------------------------
