@@ -1,7 +1,7 @@
 "_id","slug","title","summary","pageUrl","author","authorSlug","karma","voteCount","commentsCount","postedAt","wordCount","af"
 "bn2tAgg5SH6ghbygM","my-personal-takes-on-metr-s-alignment-assessment-of","My personal takes on METR’s alignment assessment of Anthropic models","Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&D update a few months ago, most of the evidence that affected the investigators' conclusions was not redacted.
 
-The control report is going to generate much less discussion than the alignment report. It paints a picture that’s only moderately bleaker than Anthropic’s December Alignment Risk Update: Anthropic’s control measures aren’t good enough to reliably prevent the models from launching ...","https://www.lesswrong.com/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of","Buck","buck","11","2","0","2026-12-23T03:38:42.622Z","3632","True"
+The control report is going to generate much less discussion than the alignment report. It paints a picture that’s only moderately bleaker than Anthropic’s December Alignment Risk Update: Anthropic’s control measures aren’t good enough to reliably prevent the models from launching ...","https://www.lesswrong.com/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of","Buck","buck","194","75","12","2026-12-23T03:38:42.622Z","3632","True"
 "N3LHaPaHHyny4oGNd","independent-assessment-of-anthropic-s-agent-control-and","Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]","Authors: David Rein, Asa Cooper Stickland, and Hjalmar Wijk
 
 Primary assessment window: Mid-October – early December
@@ -10,14 +10,14 @@ Scope: Anthropic agreed to a scope broader than the full scope of our monitori
 
 Access: Anthropic provided access to most of the items listed in our proposal; we did not prioritize requesting additional access (details).
 
-Redaction: Except as explicitl...","https://www.lesswrong.com/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and","Tim Hua","tim-hua","19","8","0","2026-12-23T00:45:09.265Z","2614","True"
+Redaction: Except as explicitl...","https://www.lesswrong.com/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and","Tim Hua","tim-hua","52","16","0","2026-12-23T00:45:09.265Z","2614","True"
 "FGdMJgonhrwewLJne","independent-assessment-of-plausible-worst-case-misalignment","Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models [METR; Oct-early Nov]","Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4)
 
 Scope: Anthropic agreed to a scope broader than the full scope of our alignment assessment proposal; for this report, we elected to focus on the scope of our proposal (details).
 
 Access: Anthropic provided the access we described as necessary, most of the access we described as additionally helpful, and broad access to staff and internal conversations (details).
 
-Redaction: Except as explicitly noted in this r...","https://www.lesswrong.com/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment","ryan_greenblatt","ryan_greenblatt","114","28","2","2026-12-22T23:39:44.880Z","4656","True"
+Redaction: Except as explicitly noted in this r...","https://www.lesswrong.com/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment","ryan_greenblatt","ryan_greenblatt","206","65","5","2026-12-22T23:39:44.880Z","4656","True"
 "k3eaTE2HJ3akkEq6w","five-basic-questions-about-reward-hacking-on-metr-tasks","Five Basic Questions About Reward Hacking on METR Tasks","I recommend reading this post on METR's notes post page.
 
 
